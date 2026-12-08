@@ -68,7 +68,7 @@ function setupGoal(state) {
   state.controlled = 3;
   const b = state.ball;
   b.owner = null;
-  b.x = PITCH.x + PITCH.w + 18; b.y = CY + 18; b.z = 10;
+  b.x = PITCH.x + PITCH.w + 18; b.y = CY + 18; b.z = 26; // high in the net: the shot visibly rose
   b.vx = 0; b.vy = 0; b.vz = 0;
   b.trail = [
     { x: 1050, y: 392, z: 26 }, { x: 1100, y: 388, z: 30 },

@@ -31,7 +31,7 @@ export const FORMATION = [
 ];
 
 export const PLAYER_R = 13;
-export const BALL_R = 7;
+export const BALL_R = 9; // reads at 256 px wide: outline + shadow + trail carry it
 export const SPEED = { base: 172, sprint: 242, ai: 158, gk: 150 };
 export const STAMINA = { max: 100, sprintDrain: 30, regen: 15, tackleCost: 18 };
 export const BALL = {
